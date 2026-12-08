@@ -1,41 +1,85 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:101828,100:0070D1&height=180&section=header&text=ASHWIN%20AS&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SYSTEMS%20%E2%80%A2%20LOCAL%20AI%20%E2%80%A2%20ANDROID%20%E2%80%A2%20EMBEDDED%20HARDWARE&descSize=13&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:0F1B2E,100:0070D1&height=190&section=header&text=ASHWIN%20AS&fontSize=48&fontColor=EAF6FF&animation=fadeIn&fontAlignY=36&desc=SYSTEMS%20%E2%80%A2%20LOCAL%20AI%20%E2%80%A2%20ANDROID%20%E2%80%A2%20EMBEDDED%20HARDWARE&descSize=14&descAlignY=60" width="100%" />
 
-<a href="https://luminastudio777.netlify.app/"><img src="https://img.shields.io/badge/WEBSITE-luminastudio777-101010?style=for-the-badge&logo=netlify&logoColor=white" /></a>
-<a href="https://github.com/ashwinasweb-kali-hacks"><img src="https://img.shields.io/badge/GITHUB-ashwinasweb--kali--hacks-101010?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://luminastudio777.netlify.app/"><img src="https://img.shields.io/badge/WEBSITE-luminastudio777-101820?style=for-the-badge&logo=netlify&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/ashwinasweb-kali-hacks"><img src="https://img.shields.io/badge/GITHUB-ashwinasweb--kali--hacks-101820?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://stardance.hackclub.com"><img src="https://img.shields.io/badge/HACK%20CLUB-Stardance%20Grantee-EC3750?style=for-the-badge&logo=hackclub&logoColor=white" alt="Hack Club" /></a>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=4CC2FF&center=true&vCenter=true&width=780&lines=I+build+local-first+AI+and+Android+tools.;I+design+custom+hardware+and+Linux+builds.;I+learn+by+building%2C+testing%2C+and+iterating." alt="Typing introduction" />
 
 </div>
 
 ---
 
-### About
+## 01 / About
 
-I'm **Ashwin** — I build local-first AI software, custom Linux builds, and Android hardware tools.
+I'm **Ashwin**, a builder and student engineer working across **local-first AI, Android systems, and embedded hardware**.
 
-Most of what I ship lives close to real devices: offline voice assistants running on local NPUs, custom Raspberry Pi cyberdecks, Bluetooth Classic HID TV remotes, and controller-first console interfaces for Android tablets.
+I like building tools that stay fast without depending on paid cloud servers — from custom RK3576 smart-glasses software and Raspberry Pi 5 cyberdecks to offline navigation maps and Bluetooth HID Android utilities.
 
----
+- Building local voice & multimodal assistants with offline fallback (`JARVIS-OS`, `SHIRO`).
+- Shipping native & hybrid Android apps tested on physical hardware (`AXTON`, `Bharat-Maps`, `Aether-Remote`).
+- Designing custom Linux + hardware builds with **Hack Club** (`CLIPER-X-OS`).
+- Portfolio: **[luminastudio777.netlify.app](https://luminastudio777.netlify.app/)**
 
-### Selected Projects
+## 02 / Featured Engineering
 
-| Project | What it is | Stack |
+| Repository | Description | Core Stack |
 |---|---|---|
-| **[AXTON](https://github.com/ashwinasweb-kali-hacks/AXTON)** | Pure black console-style game launcher and in-app WebView shell (`ai.axton.app`) with controller focus nav, 10-slot `.axtonsave` IndexedDB storage, and live mic/gamepad HUD | React, TypeScript, Vite, Android Java |
-| **[Aether-Remote](https://github.com/ashwinasweb-kali-hacks/Aether-Remote)** | Bluetooth-only Android TV remote (`HID` keyboard/consumer + `RFCOMM` companion), verified on Xiaomi Mi TV 4A with zero Wi-Fi/internet permissions | Kotlin, Jetpack Compose, Android BT HID |
-| **[Jarvis (JARVIS-OS)](https://github.com/ashwinasweb-kali-hacks/Jarvis)** | Local-first voice assistant & WebXR/Three.js workshop HUD paired with a 42-part RK3576 4K60 smart-glasses hardware build | Python, Three.js, WebXR, RK3576 |
-| **[CLIPER-X-OS](https://github.com/ashwinasweb-kali-hacks/CLIPER-X-OS)** | Custom Kali Linux distribution and 3D-printed PETG cyberdeck laptop built around Raspberry Pi 5 (16 GB) | Linux Kernel, Embedded RPi 5, CAD/PCB |
-| **[SHIRO](https://github.com/ashwinasweb-kali-hacks/SHIRO)** | Offline-first multimodal AI assistant using Ollama (`Llama` + `LLaVA` vision) with optional cloud video reasoning | Python, Node.js, Ollama |
-| **[RedmiPad-Debloat](https://github.com/ashwinasweb-kali-hacks/RedmiPad-Debloat)** | Safe, reversible non-root HyperOS / Android 14 ADB debloat toolkit with per-package rollback records | PowerShell, Android ADB |
+| **[AXTON](https://github.com/ashwinasweb-kali-hacks/AXTON)** | Controller-first pure black (`#000000`) console portal and Android WebView shell (`ai.axton.app`) with 10-slot `.axtonsave` IndexedDB saves and live mic/gamepad telemetry | React, TypeScript, Vite, Android |
+| **[Bharat-Maps](https://github.com/ashwinasweb-kali-hacks/Bharat-Maps)** | Offline-first navigation Android app for India (Tamil Nadu) using MapLibre Native, SQLite FTS5 local search, GNSS, and zero runtime telemetry | Kotlin, Jetpack Compose, MapLibre |
+| **[Aether-Remote](https://github.com/ashwinasweb-kali-hacks/Aether-Remote)** | Bluetooth-only Classic HID + RFCOMM companion remote for Android TV with zero `INTERNET` permission, verified on Xiaomi Mi TV 4A | Kotlin, Jetpack Compose, BT HID |
+| **[Jarvis](https://github.com/ashwinasweb-kali-hacks/Jarvis)** | Local-first voice assistant & WebXR/Three.js workshop HUD built around a custom 42-part RK3576 4K60 smart-glasses stack | Python, Three.js, WebXR, RK3576 |
+| **[CLIPER-X-OS](https://github.com/ashwinasweb-kali-hacks/CLIPER-X-OS)** | Custom Kali Linux OS and 3D-printed PETG cyberdeck laptop on Raspberry Pi 5 (16 GB) — backed by Hack Club Stardance X-Tier Grant | Linux Kernel, Raspberry Pi 5, CAD/PCB |
+| **[SHIRO](https://github.com/ashwinasweb-kali-hacks/SHIRO)** | Offline-first multimodal AI assistant combining local Ollama (`Llama` + `LLaVA` vision) with optional cloud video reasoning | Python, Node.js, Ollama |
+| **[RedmiPad-Debloat](https://github.com/ashwinasweb-kali-hacks/RedmiPad-Debloat)** | Safe, reversible non-root HyperOS / Android 14 ADB debloat script with package allowlists and state-backed rollback | PowerShell, Android ADB |
 
----
-
-### Core Stack
-
-- **Languages:** TypeScript, JavaScript, Kotlin, Java, Python, PowerShell, C/C++
-- **Platforms & UI:** Android SDK, Jetpack Compose, React, Vite, WebGL / Three.js, WebView
-- **Hardware & OS:** Raspberry Pi 5, ESP32 / Arduino, RK3576, Linux (`debootstrap`), Bluetooth Classic HID / ADB
+## 03 / Technology Stack
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashwinasweb-kali-hacks&show_icons=true&bg_color=0a0a0c&title_color=ffffff&text_color=b5b5b5&icon_color=0070d1&border_color=1f1f24&hide_border=false" height="165" />
+
+### Languages
+<img src="https://skillicons.dev/icons?i=ts,js,kotlin,java,py,cpp,powershell,html,css&theme=dark" alt="TypeScript, JavaScript, Kotlin, Java, Python, C++, PowerShell, HTML, CSS" />
+
+### Platforms & Tools
+<img src="https://skillicons.dev/icons?i=react,vite,androidstudio,linux,kali,arduino,raspberrypi,git,github,vscode&theme=dark" alt="React, Vite, Android, Linux, Kali, Arduino, Raspberry Pi, Git, GitHub, VS Code" />
+
+</div>
+
+## 04 / Hack Club & Coding Activity
+
+<div align="center">
+
+<a href="https://stardance.hackclub.com">
+  <img src="https://img.shields.io/badge/HACK%20CLUB-Stardance%20Grant-EC3750?style=for-the-badge&logo=hackclub&logoColor=white" alt="Hack Club Stardance" />
+</a>
+<a href="https://hackatime.hackclub.com">
+  <img src="https://img.shields.io/badge/HACKATIME-Coding%20Activity-101820?style=for-the-badge&logo=clockify&logoColor=4CC2FF" alt="Hackatime" />
+</a>
+
+<br/>
+
+Hardware & OS builder in **Hack Club** (Stardance X-Tier Grant for **CLIPER-X-OS**).
+
+</div>
+
+## 05 / Current Focus
+
+- Offline Android hardware apps (Bluetooth Classic HID, MapLibre offline maps, ADB system tools)
+- Controller-first WebView & emulator console architecture (`AXTON`)
+- Local LLM / NPU voice assistants & wearable HUD systems (`JARVIS-OS`)
+
+---
+
+<div align="center">
+
+### BUILD. TEST ON HARDWARE. ITERATE.
+
+*Real code tested on real devices.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0070D1,55:0F1B2E,100:000000&height=100&section=footer" width="100%" />
+
 </div>

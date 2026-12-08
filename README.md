@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:0F1B2E,100:0070D1&height=190&section=header&text=ASHWIN%20AS&fontSize=48&fontColor=EAF6FF&animation=fadeIn&fontAlignY=36&desc=SYSTEMS%20%E2%80%A2%20LOCAL%20AI%20%E2%80%A2%20ANDROID%20%E2%80%A2%20EMBEDDED%20HARDWARE&descSize=14&descAlignY=60" width="100%" />
 
-<a href="https://luminastudio777.netlify.app/"><img src="https://img.shields.io/badge/WEBSITE-luminastudio777-101820?style=for-the-badge&logo=netlify&logoColor=white" alt="Website" /></a>
+<a href="https://ashwin-portfolio-gules.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-ashwin--portfolio-101820?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/ashwinasweb-kali-hacks"><img src="https://img.shields.io/badge/GITHUB-ashwinasweb--kali--hacks-101820?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://stardance.hackclub.com"><img src="https://img.shields.io/badge/HACK%20CLUB-Stardance%20Grantee-EC3750?style=for-the-badge&logo=hackclub&logoColor=white" alt="Hack Club" /></a>
 
@@ -23,7 +23,7 @@ I like building tools that stay fast without depending on paid cloud servers —
 - Building local voice & multimodal assistants with offline fallback (`JARVIS-OS`, `SHIRO`).
 - Shipping native & hybrid Android apps tested on physical hardware (`AXTON`, `Bharat-Maps`, `Aether-Remote`).
 - Designing custom Linux + hardware builds with **Hack Club** (`CLIPER-X-OS`).
-- Portfolio: **[luminastudio777.netlify.app](https://luminastudio777.netlify.app/)**
+- Portfolio: **[ashwin-portfolio-gules.vercel.app](https://ashwin-portfolio-gules.vercel.app)**
 
 ## 02 / Featured Engineering
 
@@ -36,6 +36,7 @@ I like building tools that stay fast without depending on paid cloud servers —
 | **[CLIPER-X-OS](https://github.com/ashwinasweb-kali-hacks/CLIPER-X-OS)** | Custom Kali Linux OS and 3D-printed PETG cyberdeck laptop on Raspberry Pi 5 (16 GB) — backed by Hack Club Stardance X-Tier Grant | Linux Kernel, Raspberry Pi 5, CAD/PCB |
 | **[SHIRO](https://github.com/ashwinasweb-kali-hacks/SHIRO)** | Offline-first multimodal AI assistant combining local Ollama (`Llama` + `LLaVA` vision) with optional cloud video reasoning | Python, Node.js, Ollama |
 | **[RedmiPad-Debloat](https://github.com/ashwinasweb-kali-hacks/RedmiPad-Debloat)** | Safe, reversible non-root HyperOS / Android 14 ADB debloat script with package allowlists and state-backed rollback | PowerShell, Android ADB |
+| **[Portfolio](https://github.com/ashwinasweb-kali-hacks/portfolio)** | Interactive Three.js student-engineer portfolio hosted on Vercel ([live](https://ashwin-portfolio-gules.vercel.app)) | React, TypeScript, Three.js |
 
 ## 03 / Technology Stack
 
